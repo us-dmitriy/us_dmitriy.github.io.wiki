@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+[style.css](style.css)<!DOCTYPE html>
 <html lang="ru"> 
 <meta charset="UTF-8">
 <head>
